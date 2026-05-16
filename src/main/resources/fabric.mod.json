@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "sulfur-cube-plus",
+	"version": "${version}",
+	"name": "sulfur-cube-plus",
+	"description": "Adds redstone block functionalities to sulfur cubes.",
+	"authors": [
+		"TheFoxThatHates"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/sulfur-cube-plus/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"fox.sulfurcubeplus.Sulfurcubeplus"
+		],
+		"client": [
+			"fox.sulfurcubeplus.client.SulfurcubeplusClient"
+		],
+		"fabric-datagen": [
+			"fox.sulfurcubeplus.client.SulfurcubeplusDataGenerator"
+		]
+	},
+	"mixins": [
+		"sulfur-cube-plus.mixins.json",
+		{
+			"config": "sulfur-cube-plus.client.mixins.json",
+			"environment": "client"
+		}
+	],
+    "accessWidener": "sulfur-cube-plus.classtweaker",
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.2-",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

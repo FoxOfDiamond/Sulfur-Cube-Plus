@@ -1,0 +1,4 @@
+classTweaker  v1  official
+
+accessible class net/minecraft/world/level/Level
+accessible field net/minecraft/world/entity/Entity blockPosition Lnet/minecraft/core/BlockPos;

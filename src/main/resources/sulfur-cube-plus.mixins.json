@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "fox.sulfurcubeplus.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "LivingEntityAccessInterface",
+    "EntityMixin",
+    "ServerLevelMixin",
+    "SignalGetterMixin",
+    "SulfurCubeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+	}
+}
